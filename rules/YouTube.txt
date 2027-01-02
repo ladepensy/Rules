@@ -1,4 +1,4 @@
-# > YouTube (domain-only, safe to place before Google.txt)
+# > YouTube
 DOMAIN-SUFFIX,googlevideo.com
 DOMAIN-SUFFIX,youtube.com
 DOMAIN-SUFFIX,youtu.be
@@ -9,6 +9,5 @@ DOMAIN-SUFFIX,youtubeeducation.com
 DOMAIN-SUFFIX,youtubegaming.com
 DOMAIN-SUFFIX,youtubekids.com
 DOMAIN-SUFFIX,withyoutube.com
+DOMAIN-SUFFIX,ggpht.com
 DOMAIN,youtubei.googleapis.com
-DOMAIN,yt3.ggpht.com
-DOMAIN,yt4.ggpht.com
