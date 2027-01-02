@@ -8,6 +8,7 @@ DOMAIN-SUFFIX,ai.google.dev
 DOMAIN-SUFFIX,generativeai.google
 DOMAIN-SUFFIX,deepmind.google
 DOMAIN-SUFFIX,deepmind.com
+DOMAIN-SUFFIX,labs.google
 DOMAIN,generativelanguage.googleapis.com
 DOMAIN,proactivebackend-pa.googleapis.com
 DOMAIN,geller-pa.googleapis.com
@@ -24,6 +25,10 @@ DOMAIN,antigravity.googleapis.com
 DOMAIN,antigravity-pa.googleapis.com
 DOMAIN,cloudcode-pa.googleapis.com
 DOMAIN,daily-cloudcode-pa.googleapis.com
+DOMAIN,aicode.googleapis.com
+DOMAIN,antigravity-cli-auto-updater-974169037036.us-central1.run.app
+DOMAIN,antigravity-ide-auto-updater-974169037036.us-central1.run.app
+DOMAIN,antigravity-hub-auto-updater-974169037036.us-central1.run.app
 
 # Google sign-in and shared resources
 DOMAIN,accounts.google.com
@@ -36,6 +41,12 @@ DOMAIN,firebaseinstallations.googleapis.com
 DOMAIN,storage.googleapis.com
 DOMAIN-SUFFIX,gstatic.com
 DOMAIN-SUFFIX,googleusercontent.com
+DOMAIN-SUFFIX,gvt1.com
+DOMAIN-SUFFIX,gvt2.com
+DOMAIN-SUFFIX,gvt3.com
+DOMAIN-SUFFIX,pki.goog
+DOMAIN-SUFFIX,withgoogle.com
+DOMAIN-SUFFIX,google.dev
 DOMAIN,dl.google.com
 DOMAIN,update.googleapis.com
 
