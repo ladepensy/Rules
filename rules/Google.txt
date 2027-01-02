@@ -41,16 +41,31 @@ DOMAIN,firebaseinstallations.googleapis.com
 DOMAIN,storage.googleapis.com
 DOMAIN-SUFFIX,gstatic.com
 DOMAIN-SUFFIX,googleusercontent.com
+DOMAIN-SUFFIX,ggpht.com
 DOMAIN-SUFFIX,gvt1.com
 DOMAIN-SUFFIX,gvt2.com
 DOMAIN-SUFFIX,gvt3.com
 DOMAIN-SUFFIX,pki.goog
+DOMAIN-SUFFIX,goog
 DOMAIN-SUFFIX,withgoogle.com
 DOMAIN-SUFFIX,google.dev
+DOMAIN-SUFFIX,g.co
+DOMAIN-SUFFIX,goo.gl
+DOMAIN-SUFFIX,recaptcha.net
+DOMAIN-SUFFIX,doubleclick.net
+DOMAIN-SUFFIX,2mdn.net
+DOMAIN-SUFFIX,google-analytics.com
+DOMAIN-SUFFIX,googletagmanager.com
+DOMAIN-SUFFIX,googlesyndication.com
+DOMAIN-SUFFIX,googleadservices.com
+DOMAIN-SUFFIX,firebaseio.com
+DOMAIN-SUFFIX,firebaseapp.com
 DOMAIN,dl.google.com
 DOMAIN,update.googleapis.com
 
 # google
+DOMAIN-SUFFIX,google
 DOMAIN-SUFFIX,googleapis.com
 DOMAIN-SUFFIX,google.com
+DOMAIN-SUFFIX,google.co.jp
 DOMAIN-SUFFIX,google.com.hk
